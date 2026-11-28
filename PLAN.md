@@ -59,7 +59,7 @@ One exception: the local map heatmap. OpenSEO already has one (a grid of Google 
 - **Brand voice (decision 3), November 28, 2026.** Combine both options. The tool crawls sample pages from the client's site into a stored voice profile the team can read and edit, and it also takes notes the team types in. The content studio writes from both. The owner intake questions for the typed-notes half are in [CONTENT-STYLE-QUESTIONS.md](./CONTENT-STYLE-QUESTIONS.md).
 - **Draft writer provider (decision 4, part one), November 28, 2026.** Claude is the preferred LLM provider for writing content drafts. The API key goes in the app's environment settings, never in the repo.
 - **Draft writing cost (decision 4, part two), November 28, 2026.** Claude spend for content writing stays under $8 per client per month. The app tracks Claude usage per client so the team can see it against that target.
-- **Publish approval (decision 4, part three), November 28, 2026.** Approval is an on/off toggle per client or per workflow, not a hard requirement. Auto mode: the AI agent uploads and publishes drafts on its own. Approval mode: a person on the team must approve each draft before the agent publishes it. New clients start in approval mode until the team switches them to auto.
+- **Publish approval (decision 4, part three), November 28, 2026.** Approval is an on/off toggle per client or per workflow, not a hard requirement. Auto mode: the AI agent uploads and publishes drafts on its own. Approval mode: a person on the team must approve each draft before the agent publishes it. Default confirmed by Mitchell: new clients start in approval mode until the team switches them to auto.
 
 ## Decisions needed before any build
 
