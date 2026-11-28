@@ -54,12 +54,13 @@ One exception: the local map heatmap. OpenSEO already has one (a grid of Google 
 
 - **Hosting (decision 1), November 28, 2026.** Cloudflare in Mitchell's own account. Not Docker on a server he controls, not OpenSEO's cloud, and not Every App.
 - **SEO data account (decision 2), November 28, 2026.** DataForSEO direct as the backend data source, using Mitchell's existing DataForSEO connector and API key from earlier report pulls that worked. No new account setup. Not OpenSEO's hosted data and not treg.to. The key lives in the app's environment settings, never in the repo.
+- **Brand voice (decision 3), November 28, 2026.** Combine both options. The tool crawls sample pages from the client's site into a stored voice profile the team can read and edit, and it also takes notes the team types in. The content studio writes from both.
 
 ## Decisions needed before any build
 
 1. **Hosting.** Decided November 28, 2026; see "Decided" above.
 2. **SEO data account.** Decided November 28, 2026; see "Decided" above.
-3. **Brand voice.** How the tool learns a client's voice. One option is to crawl sample pages into a stored voice profile the team can read and edit. Another is notes the team types. Both can be combined. This choice shapes the content studio and is open.
+3. **Brand voice.** Decided November 28, 2026; see "Decided" above.
 4. **Who writes the drafts.** Which LLM provider, what a typical client costs per month, and whether a person must approve a draft before an agent publishes it.
 5. **Who may approve risky edits.** Changes that could drop a ranking (redirects, deleting a page, rewriting a page that already ranks well) need a named person on the team.
 6. **GitHub.** Stop syncing with upstream either way. Say if this fork should move to a standalone repo that is not a GitHub fork of every-app.
