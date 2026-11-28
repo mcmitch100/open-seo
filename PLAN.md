@@ -17,6 +17,8 @@ Clients do not need logins in the first version. The team works in one shared wo
 3. **Keep a to-do list.** Website improvements, most important first. Each item is written so an AI agent can make the change: the page, what is true now, the exact change, why, how to check it, and whether a person must approve it first. The list stays current as new audits and rank checks come in.
 4. **Write the content.** Alongside that list, the tool creates content for the client: ideas, new website pages, blog posts, and scripts, written in that client's brand voice. Gaps from the audit and the keyword list feed the ideas. A finished draft becomes an item on the to-do list so the agent can put it on the site.
 
+**Content principle.** Everything the tool writes, blog posts most of all, must be genuinely helpful and 100% focused on the person searching. Each piece answers what that searcher needs with the most useful information possible, not filler written for search engines or for the business's own sake. A draft that doesn't meet this bar does not go on the to-do list.
+
 The tool prepares the work. It does not publish to a live client site, and it does not talk to GoHighLevel or any PowerFlo API, until Mitchell decides otherwise.
 
 ## Rebuild approach
