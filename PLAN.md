@@ -61,6 +61,7 @@ One exception: the local map heatmap. OpenSEO already has one (a grid of Google 
 - **Draft writing cost (decision 4, part two), November 28, 2026.** Claude spend for content writing stays under $8 per client per month. The app tracks Claude usage per client so the team can see it against that target.
 - **Publish approval (decision 4, part three), November 28, 2026.** Approval is an on/off toggle per client or per workflow, not a hard requirement. Auto mode: the AI agent uploads and publishes drafts on its own. Approval mode: a person on the team must approve each draft before the agent publishes it. Default confirmed by Mitchell: new clients start in approval mode until the team switches them to auto.
 - **Risky edit approver (decision 5), November 28, 2026.** Taz (operations/COO) is the named approver for risky edits: changes that could drop a ranking, such as redirects, deleting a page, or rewriting a page that already ranks well. These items stay flagged on the to-do list until Taz approves them, whatever the client's publish toggle is set to.
+- **GitHub (decision 6), November 28, 2026.** Stop syncing with upstream, and move this fork to a standalone repository under mcmitch100 that is not a GitHub fork of every-app/open-seo. The move happens as its own step before the build starts, keeping the code history, this plan, and the MIT `LICENSE` with its copyright notice.
 
 ## Decisions needed before any build
 
@@ -69,5 +70,5 @@ One exception: the local map heatmap. OpenSEO already has one (a grid of Google 
 3. **Brand voice.** Decided November 28, 2026; see "Decided" above.
 4. **Who writes the drafts.** Decided November 28, 2026; see "Decided" above.
 5. **Who may approve risky edits.** Decided November 28, 2026; see "Decided" above.
-6. **GitHub.** Stop syncing with upstream either way. Say if this fork should move to a standalone repo that is not a GitHub fork of every-app.
+6. **GitHub.** Decided November 28, 2026; see "Decided" above.
 7. **Several sites per client.** Version 1 can be one site per client record. Say if a real account needs several sites grouped on day one.
