@@ -53,7 +53,7 @@ One exception: the local map heatmap. OpenSEO already has one (a grid of Google 
 ## Decided
 
 - **Hosting (decision 1), November 28, 2026.** Cloudflare in Mitchell's own account. Not Docker on a server he controls, not OpenSEO's cloud, and not Every App.
-- **SEO data account (decision 2), November 28, 2026.** No direct DataForSEO account and no treg.to. Mitchell will get SEO data from OpenSEO itself, through a connector and API access he expects he already has. Open conflict to resolve before building: per RESEARCH.md, hosted OpenSEO (openseo.so) resells DataForSEO data with a 28% markup, and pulling data from it means the app depends on OpenSEO's systems, which the standalone goal above rules out. The OpenSEO connector and API access still need to be confirmed.
+- **SEO data account (decision 2), November 28, 2026.** DataForSEO direct as the backend data source, using Mitchell's existing DataForSEO connector and API key from earlier report pulls that worked. No new account setup. Not OpenSEO's hosted data and not treg.to. The key lives in the app's environment settings, never in the repo.
 
 ## Decisions needed before any build
 
