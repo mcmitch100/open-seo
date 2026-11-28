@@ -54,7 +54,7 @@ One exception: the local map heatmap. OpenSEO already has one (a grid of Google 
 
 - **Hosting (decision 1), November 28, 2026.** Cloudflare in Mitchell's own account. Not Docker on a server he controls, not OpenSEO's cloud, and not Every App.
 - **SEO data account (decision 2), November 28, 2026.** DataForSEO direct as the backend data source, using Mitchell's existing DataForSEO connector and API key from earlier report pulls that worked. No new account setup. Not OpenSEO's hosted data and not treg.to. The key lives in the app's environment settings, never in the repo.
-- **Brand voice (decision 3), November 28, 2026.** Combine both options. The tool crawls sample pages from the client's site into a stored voice profile the team can read and edit, and it also takes notes the team types in. The content studio writes from both.
+- **Brand voice (decision 3), November 28, 2026.** Combine both options. The tool crawls sample pages from the client's site into a stored voice profile the team can read and edit, and it also takes notes the team types in. The content studio writes from both. The owner intake questions for the typed-notes half are in [CONTENT-STYLE-QUESTIONS.md](./CONTENT-STYLE-QUESTIONS.md).
 
 ## Decisions needed before any build
 
