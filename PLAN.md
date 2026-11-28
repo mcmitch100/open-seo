@@ -53,11 +53,12 @@ One exception: the local map heatmap. OpenSEO already has one (a grid of Google 
 ## Decided
 
 - **Hosting (decision 1), November 28, 2026.** Cloudflare in Mitchell's own account. Not Docker on a server he controls, not OpenSEO's cloud, and not Every App.
+- **SEO data account (decision 2), November 28, 2026.** No direct DataForSEO account and no treg.to. Mitchell will get SEO data from OpenSEO itself, through a connector and API access he expects he already has. Open conflict to resolve before building: per RESEARCH.md, hosted OpenSEO (openseo.so) resells DataForSEO data with a 28% markup, and pulling data from it means the app depends on OpenSEO's systems, which the standalone goal above rules out. The OpenSEO connector and API access still need to be confirmed.
 
 ## Decisions needed before any build
 
 1. **Hosting.** Decided November 28, 2026; see "Decided" above.
-2. **SEO data account.** His own DataForSEO account, or treg.to. Rough costs are in RESEARCH.md.
+2. **SEO data account.** Decided November 28, 2026; see "Decided" above.
 3. **Brand voice.** How the tool learns a client's voice. One option is to crawl sample pages into a stored voice profile the team can read and edit. Another is notes the team types. Both can be combined. This choice shapes the content studio and is open.
 4. **Who writes the drafts.** Which LLM provider, what a typical client costs per month, and whether a person must approve a draft before an agent publishes it.
 5. **Who may approve risky edits.** Changes that could drop a ranking (redirects, deleting a page, rewriting a page that already ranks well) need a named person on the team.
